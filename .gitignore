@@ -1,0 +1,54 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+
+# ===============================
+# Virtual Environments
+# ===============================
+venv/
+.env/
+.envrc/
+
+# ===============================
+# Logs
+# ===============================
+success.log
+error.log
+error.log.bak
+
+# ===============================
+# Downloaded Media (Year/Month)
+# ===============================
+/20*/
+# (covers folders like 2023/, 2024/, 2025/, etc.)
+
+# ===============================
+# OS / Editor Files
+# ===============================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# ===============================
+# Misc
+# ===============================
+*.tmp
+*.bak
+
+# ===============================
+# Files
+# ===============================
+data.json
+memories_history.json
+test/
